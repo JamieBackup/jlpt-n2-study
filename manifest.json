@@ -1,0 +1,10 @@
+{
+  "name": "N2 隨身學習機｜通勤・洗澡・刷卡",
+  "short_name": "N2 學習機",
+  "description": "專為 2027/07 JLPT N2 打造的跨裝置隨身日文學習 PWA（單手刷卡、洗澡免動手雙語連播、通勤快測、跨裝置同步）",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#091128",
+  "theme_color": "#091128",
+  "orientation": "portrait"
+}
